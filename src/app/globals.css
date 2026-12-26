@@ -1,2 +1,107 @@
 @import "tailwindcss";
 
+/* ===============================
+    BEAUTY & THE BACKEND
+    Brand Design System
+  ================================*/
+
+  @theme {
+    /* Core Colours */
+    --color-vanilla-cream: #fff1d6;
+    --color-india-ink: #201a22;
+
+    /* Primary Brand Colours */
+    --color-hot-gossip: #f04498;
+    --color-hocus-pocus: #b995e5;
+
+    /* Accent Colours */
+    --color-golden-hour: #f5b945;
+    --color-cherry-bomb: #c3293e;
+    --color-electric-blue: #3157a4;
+    --color-peach-fuzz: #f2a77e;
+
+    /* Brand Shadows */
+    --shadow-retro: 4px 4px 0px #201a22;
+    --shadow-retro-sm: 2px 2px 0px #201a22;
+    --shadow-retro-lg: 6px 6px 0px #201a22;
+    --shadow-window: 4px 6px 12px rgba(32, 26, 34, 0.3);
+    --shadow-paper: 3px 4px 8px rgba(32, 26, 34, 0.2);
+  }
+
+  /* ===============================
+    Brand Typography
+  ================================*/
+
+  @theme inline {
+    --font-heading: var(--font-caprasimo), Georgia, serif;
+    --font-body: var(--font-nunito), Arial, sans-serif;
+    --font-pixel: var(--font-vt323), monospace;
+    --font-script: var(--font-lobster-two), cursive;
+  }
+
+  /* ===============================
+    Global Styles
+  ================================*/
+
+@layer base {
+  body {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  h1,
+  h1,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-caprasimo), Georgia, serif;
+    font-weight: 400;
+    line-height: 1.15;
+  }
+
+  p {
+    line-height: 1.6;
+  }
+
+  ::selection {
+    background-color: var(--color-hot-gossip);
+    color: var(--color-india-ink);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-electric-blue);
+    outline-offset: 4px;
+  }
+}
+  
+/* ===============================
+   Layout Utilities
+================================ */
+
+@utility site-container {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+
+  @media (width >= 48rem) {
+    padding-inline: 2rem;
+  }
+
+  @media (width >= 64rem) {
+    padding-inline: 3rem;
+  }
+}
+
+@utility section-spacing {
+  padding-block: 3rem;
+
+  @media (width >= 48rem) {
+    padding-block: 4rem;
+  }
+
+  @media (width >= 64rem) {
+    padding-block: 5rem;
+  }
+}
