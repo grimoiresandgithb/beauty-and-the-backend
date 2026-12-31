@@ -73,6 +73,16 @@
     outline: 3px solid var(--color-electric-blue);
     outline-offset: 4px;
   }
+
+  html {
+    scroll-padding-top: 7rem;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
 }
   
 /* ===============================
@@ -104,4 +114,27 @@
   @media (width >= 64rem) {
     padding-block: 5rem;
   }
+}
+
+/* ===============================
+   Decorative Patterns
+================================ */
+
+@utility halftone-pattern {
+  background-image: radial-gradient(
+    circle,
+    var(--color-india-ink) 35%,
+    transparent 38%
+  );
+
+  background-size: 12px 12px;
+
+  mask-image: linear-gradient(
+    110deg,
+    black 0%,
+    black 15%,
+    transparent 85%
+  );
+
+  opacity: 0.65;
 }

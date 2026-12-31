@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 import { Caprasimo, Nunito, VT323, Lobster_Two, } from "next/font/google";
-
+import Navigation from "@/components/layout/Navigation";
+import Footer from "@/components/layout/Footer";
 
 
   /* ===============================
@@ -56,7 +57,13 @@ export default function RootLayout({
       className={`${caprasimo.variable} ${nunito.variable} ${vt323.variable} ${lobsterTwo.variable}`}
     >
       <body className="min-h-screen bg-vanilla-cream text-india-ink font-body">
+
+        <Navigation />
+
         {children}
+
+        <Footer />
+        
       </body>
     </html>
   );
